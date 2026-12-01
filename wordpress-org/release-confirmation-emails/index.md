@@ -9,7 +9,7 @@ Access to the Release Management dashboard is limited to plugin committers, and 
 When WordPress.org detects a new version has been tagged in SVN, all committers are automatically sent an email notifying them that a new release is pending, who made it, and a link to the dashboard to confirm the release.
 Plugin committers will also see a banner on the top of your WordPress.org plugins page directing you to the Release Management dashboard.
 
-Once confirmed, the release will proceed as usual and should update within a few minutes.
+Once confirmed, the release goes through the same cooldown as other plugin releases before WordPress.org offers it to sites. The cooldown is measured from the confirmation, so confirming the release does not skip it. See [Automated Security Review](https://developer.wordpress.org/plugins/wordpress-org/automated-security-review/).
 
 ## Requirements
 
