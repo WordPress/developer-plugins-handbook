@@ -10,9 +10,9 @@ add_menu_page(
   string $menu_title,
   string $capability,
   string $menu_slug,
-  callable $function = '',
+  callable $callback = '',
   string $icon_url = '',
-  int $position = null
+  int|float $position = null
 );
 ```
 ### Example

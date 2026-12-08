@@ -16,9 +16,11 @@ You can add new fields to existing sections using [`add_settings_field()`](https
 register_setting(
   string $option_group,
   string $option_name,
-  callable $sanitize_callback = ''
+  array $args = []
 );
 ```
+
+Since WordPress 4.7, the third parameter is an array of arguments, such as `type`, `description`, `sanitize_callback` and `default`. A sanitize callback passed directly as the third parameter still works for backward compatibility.
 
 Please refer to the Function Reference about [`register_setting()`](https://developer.wordpress.org/reference/functions/register_setting/) for full explanation about the used parameters.
 
@@ -29,7 +31,8 @@ add_settings_section(
   string $id,
   string $title,
   callable $callback,
-  string $page
+  string $page,
+  array $args = []
 );
 ```
 
@@ -105,7 +108,7 @@ function wporg_settings_field_callback() {
 ```
 get_option(
   string $option,
-  mixed $default = false
+  mixed $default_value = false
 );
 ```
 
