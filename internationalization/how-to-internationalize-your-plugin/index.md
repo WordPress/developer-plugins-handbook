@@ -226,12 +226,12 @@ It's also used to explain placeholders in a string like `_n_noop( '<strong>Versi
 
 ```
 /* translators: 1: WordPress version number, 2: plural number of bugs. */
-_n_noop( '<strong>Version %1$s</strong> addressed %2$s bug.','<strong>Version %1$s</strong>strong> addressed %2$s bugs.' );
+_n_noop( '<strong>Version %1$s</strong> addressed %2$s bug.', '<strong>Version %1$s</strong> addressed %2$s bugs.' );
 ```
 
 ## Newline characters
 
-Gettext doesn't like `r` (ASCII code: 13) in translatable strings, so please avoid it and use `n` instead.
+Gettext doesn't like `\r` (ASCII code: 13) in translatable strings, so please avoid it and use `\n` instead.
 
 ## Empty strings
 
