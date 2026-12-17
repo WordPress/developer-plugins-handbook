@@ -46,7 +46,7 @@ echo esc_html(sanitize_text_field($_POST['example']));
 
 #### Sanitize: Using filter functions to sanitize
 
-**Note**: When using functions like `filter_var`, `filter_var_array`, `filter_input` and/or `filter_input_array` you will need to [set the FILTER parameter to any kind of filter that sanitizes the input](https://www.php.net/manual/en/filter.filters.php).
+**Note**: When using functions like `filter_var`, `filter_var_array`, `filter_input` and/or `filter_input_array` you will need to [set the FILTER parameter to any kind of filter that sanitizes the input](https://www.php.net/manual/en/filter.constants.sanitization.php).
 
 Leaving the filter parameter empty, PHP by default will apply the filter "FILTER_DEFAULT" **which is not sanitizing at all**.
 
@@ -339,7 +339,7 @@ Please check out our tips on how to [structure files and folders in a plugin](ht
 
 Your headers are either missing or incomplete.
 
-Please review [Header Requirements](https://developer.wordpress.org/plugins/the-basics/header-requirements/) and update your plugin accordingly, putting the headers in only the main file.
+Please review [Header Requirements](https://developer.wordpress.org/plugins/plugin-basics/header-requirements/) and update your plugin accordingly, putting the headers in only the main file.
 
 #### Incomplete Readme
 
