@@ -2,7 +2,7 @@
 
 The security of code in WordPress plugins is taken [very seriously](https://wordpress.org/about/security/).
 
-[warning]If you have found a plugin with a security issue, please read [Reporting Plugin Security Issues](https://developer.wordpress.org/plugins/wordpress-org/plugin-security/reporting-plugin-security-issues/).[/warning]
+[warning]If you have found a plugin with a security issue, please read [Reporting Plugin Security Issues](https://developer.wordpress.org/plugins/wordpress-org/reporting-plugin-security-issues/).[/warning]
 
 When a plugin vulnerability is verified by the WordPress Security Team, they contact the plugin author and direct them as to how to fix and release a secure version of the plugin. If there is a lack of response from the plugin author or if the vulnerability is severe, the plugin/theme is pulled from the public directory, and in some cases, fixed and updated directly by the Security Team.
 
@@ -45,7 +45,7 @@ The plugin and security teams will work with the plugin author (and the reporter
 
 ### How do I request my plugin be automatically updated?
 
-If you feel your plugin has a large enough user base or the issue is of great significance, email `plugin@wordpress.org` **before** you push the code. Include a patch of the changes for review in the email, and explain why you feel this should be automated.
+If you feel your plugin has a large enough user base or the issue is of great significance, email `plugins@wordpress.org` **before** you push the code. Include a patch of the changes for review in the email, and explain why you feel this should be automated.
 
 ### Can I include changes besides the security related ones for automated updates?
 
