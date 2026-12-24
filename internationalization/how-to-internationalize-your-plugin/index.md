@@ -231,7 +231,7 @@ _n_noop( '<strong>Version %1$s</strong> addressed %2$s bug.','<strong>Version %1
 
 ## Newline characters
 
-Gettext doesn't like `r` (ASCII code: 13) in translatable strings, so please avoid it and use `n` instead.
+Gettext doesn't like `\r` (ASCII code: 13) in translatable strings, so please avoid it and use `\n` instead.
 
 ## Empty strings
 
