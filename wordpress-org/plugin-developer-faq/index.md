@@ -161,11 +161,19 @@ Again, this is a brief overview. Please read the guidelines, as the full list is
 
 ### Are there plugins you don't accept?
 
-We don't accept plugins that do 'nothing,' are illegal, or encourage bad behavior. This includes black hat SEO spamming, content spinners, hate-plugins, and so on.
+We do not accept plugins that have no meaningful purpose or provide no practical functionality.
 
-Similarly we do not accept framework plugins or library plugins. If your plugin has to require other plugins or themes to edit themselves in order to use your plugin, it's a library. If your plugin is a template from which more code can be built by customizing the files directly, it's a framework or boilerplate. Frameworks and libraries should be packaged with each plugin (hopefully in a way that doesn't conflict with other plugins using the framework or libraries). At least until core supports plugin dependencies.
+We also do not accept plugins that facilitate illegal activity or encourage harmful behavior. This includes, but is not limited to, black-hat SEO tools, content spinners, fake content creators, scrapers, hate-related plugins, and similar software.
 
-We also don't accept 100% copies of other people's work or plugins that duplicate functionality found in WordPress Core. Basically, your plugin should do something new, or in a new way, or solve a specific issue.
+We do not accept new plugins that allow arbitrary code insertion or execution. Examples include PHP or JavaScript editors, file managers, and AI tools that generate code intended to be executed on the site. HTML output is permitted, provided it is properly escaped and handled securely.
+
+Plugins must not download or execute code from external sources or serve just as a tool to install other plugins. Please refer to [Guideline 8](https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/#8-plugins-may-not-send-executable-code-via-third-party-systems) for more information.
+
+Similarly, we do not accept framework plugins or library plugins. If your plugin has to require other plugins or themes to edit themselves in order to use your plugin, it is a library. If your plugin is a template from which more code can be built by customizing the files directly, it is a framework or boilerplate. Frameworks and libraries should be packaged with each plugin, preferably in a way that does not conflict with other plugins using the framework or libraries.
+
+We do not accept plugins that are essentially copies of existing work or that merely duplicate functionality already provided by WordPress Core. Your plugin should introduce new functionality, solve a specific problem, or provide a meaningfully different approach to an existing solution.
+
+Likewise, we generally do not accept plugins whose functionality is already extensively represented in the Plugin Directory by hundreds of comparable alternatives, unless they provide clear, meaningful differentiation or introduce substantial innovation.
 
 ### I want to redo, upgrade, or rebrand my existing plugin. I just submit again, right?
 
