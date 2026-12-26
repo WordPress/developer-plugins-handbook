@@ -233,7 +233,7 @@ function prefix_validate_my_arg( $value, $request, $param ) {
 }
 
 /**
- * Our santization callback for `my-arg` parameter.
+ * Our sanitization callback for `my-arg` parameter.
  *
  * @param mixed           $value   Value of the my-arg parameter.
  * @param WP_REST_Request $request Current request object.

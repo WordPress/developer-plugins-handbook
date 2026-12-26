@@ -28,7 +28,7 @@ A good way to do this is with a prefix. For example, if your plugin is called "E
 
 [info]Because you are making code as a part of the **WordPress** project, you must avoid the use of prefixes that have a high probability of conflicting with the core WordPress. This includes but is not limited to: `__` (double underscores), `wp_` , `WordPress`, or `_` (single underscore)
 
-If you are making code for a 'sub' plugin (such as a WooCommece extension), you would similarly need to avoid using any of their normal/common prefixes (i.e. Woo, WooCommerce).
+If you are making code for a 'sub' plugin (such as a WooCommerce extension), you would similarly need to avoid using any of their normal/common prefixes (i.e. Woo, WooCommerce).
 
 You can use them _inside_ your classes or namespace, but not as stand-alone function/namespace/class.[/info]
 

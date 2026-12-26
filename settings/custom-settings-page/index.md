@@ -68,7 +68,7 @@ function wporg_section_developers_callback( $args ) {
 }
 
 /**
- * Pill field callbakc function.
+ * Pill field callback function.
  *
  * WordPress has magic interaction with the following keys: label_for, class.
  * - the "label_for" key value is used for the "for" attribute of the <label>.

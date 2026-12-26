@@ -49,7 +49,7 @@ Along with the ability to control these tools, there are several new filters for
 - `wp_privacy_anonymize_data` – filters the anonymous data for each type.
 - `wp_privacy_exports_dir` – filters the directory used to store personal data export files.
 - `wp_privacy_exports_url` – filters the URL of the directory used to store personal data export files.
-- `user_confirmed_action_email_content` – Filters the body of the user request confirmation email. The email is sent to an administrator when an user request is confirmed.
+- `user_confirmed_action_email_content` – Filters the body of the user request confirmation email. The email is sent to an administrator when a user request is confirmed.
 - `user_erasure_fulfillment_email_to` – Filters the recipient of the data erasure fulfillment notification.
 - `user_erasure_complete_email_subject` – Filters the subject of the email sent when an erasure request is completed.
 - `user_confirmed_action_email_content` – Filters the body of the data erasure fulfillment notification. The email is sent to a user when a their data erasure request is fulfilled by an administrator.
