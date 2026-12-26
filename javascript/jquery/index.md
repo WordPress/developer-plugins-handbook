@@ -5,7 +5,7 @@
 Your jQuery script runs on the user's browser after your WordPress webpage is received. A basic jQuery statement has two parts: a selector that determines which HTML elements the code applies to, and an action or event, which determines what the code does or what it reacts to. The basic event statement looks like this:
 
 ```
-jQuery.(selector).event(function);
+jQuery(selector).event(function);
 ```
 
 When an event, such as a mouse click, occurs in an HTML element selected by the selector, the function that is defined inside the final set of parentheses is executed.
@@ -40,7 +40,7 @@ In the [article on AJAX](https://developer.wordpress.org/plugins/javascript/ajax
 The selector is the same form as CSS selectors: `.class` or `#id`. There's many [more forms](https://api.jquery.com/category/selectors/ "jQuery Reference"), but these are the two you will frequently use. In our example, we will use class `.pref`. There's also a slew of possible [events](https://api.jquery.com/category/events/ "jQuery Reference"), one you will likely use a lot is _‘click'_. In our example we will use _‘change'_ to capture a radio button selection. Be aware that jQuery events are often named somewhat differently than those with JavaScript. So far, after we add in an empty anonymous function, our example statement looks like this:
 
 ```
-$.(".pref").change(function(){
+$(".pref").change(function(){
   /*do stuff*/
 });
 ```
