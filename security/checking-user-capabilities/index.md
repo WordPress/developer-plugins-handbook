@@ -38,7 +38,7 @@ The example below creates a link on the frontend which gives the ability to tras
  *
  * @param string $content   Existing content.
  *
- * @return string|null
+ * @return string
  */
 function wporg_generate_delete_link( $content ) {
   // Run only for single post page.
@@ -54,7 +54,7 @@ function wporg_generate_delete_link( $content ) {
     return $content . ' <a href="' . esc_url( $url ) . '">' . esc_html__( 'Delete Post', 'wporg' ) . '</a>';
   }
 
-  return null;
+  return $content;
 }
 
 /**
@@ -107,7 +107,7 @@ To accomplish this, we will check that the current user has the capability `edit
  *
  * @param string $content   Existing content.
  *
- * @return string|null
+ * @return string
  */
 function wporg_generate_delete_link( $content ) {
   // Run only for single post page.
@@ -123,7 +123,7 @@ function wporg_generate_delete_link( $content ) {
     return $content . ' <a href="' . esc_url( $url ) . '">' . esc_html__( 'Delete Post', 'wporg' ) . '</a>';
   }
 
-  return null;
+  return $content;
 }
 
 /**
