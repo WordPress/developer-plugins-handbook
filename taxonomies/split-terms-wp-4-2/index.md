@@ -107,7 +107,7 @@ Consider the case above, where your plugin stores term IDs in an option named `f
 
 ```
 /**
- * Retrieve information about split terms and udpates the featured_tags option with the new term IDs.
+ * Retrieve information about split terms and updates the featured_tags option with the new term IDs.
  *
  * @return void
  */

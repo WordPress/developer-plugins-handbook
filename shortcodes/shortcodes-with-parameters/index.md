@@ -13,7 +13,7 @@ Shortcode `[$tag]` can accept parameters, known as attributes:
 Shortcode handler function can accept 3 parameters:
 
 - `$atts` – array – `[$tag]` attributes
-- `$content` – string – The content inside your shortcode. In the exampe above, it will be "Having fun with WordPress.org shortcodes".
+- `$content` – string – The content inside your shortcode. In the example above, it will be "Having fun with WordPress.org shortcodes".
 - `$tag` – string – the name of the `[$tag]` (i.e. the name of the shortcode)
 
 ```

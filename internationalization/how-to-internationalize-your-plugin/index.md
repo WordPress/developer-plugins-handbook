@@ -63,7 +63,7 @@ __( 'Blog Options', 'my-plugin' );
 
 `__( 'Translate me.' , $text_domain );`[/warning]
 
-To echo a retrieved tranlsation, use [`_e()`](https://developer.wordpress.org/reference/functions/_e/). So instead of writing:
+To echo a retrieved translation, use [`_e()`](https://developer.wordpress.org/reference/functions/_e/). So instead of writing:
 
 ```
 echo __( 'WordPress is the best!', 'my-plugin' );

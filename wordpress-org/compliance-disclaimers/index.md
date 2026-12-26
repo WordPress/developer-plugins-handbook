@@ -4,7 +4,7 @@ As of **April 12, 2018**, [Guideline 9](https://developer.wordpress.org/plugins
 
 - implying that a plugin can create, provide, automate, or guarantee legal compliance
 
-Some plugins offer to assist a site with being ‘compliant’ with laws like the ADA, GDPR, EU Cookie Law, VAT, HIPPA, PCI, and so on.
+Some plugins offer to assist a site with being ‘compliant’ with laws like the ADA, GDPR, EU Cookie Law, VAT, HIPAA, PCI, and so on.
 
 No plugin can offer 100% legal compliance. They can (and do) assist sites with being more compliant. Still, at the end of the day, the responsibility remains with the site administrators to ensure their sites meet the qualifications for any compliance. Even services are not providing full compliance, just compliance when _their_ service is in use.
 
