@@ -46,7 +46,7 @@ function wporg_export_user_data_by_email( $email_address, $page = 1 ) {
       'author_email' => $email_address,
       'number'       => $number,
       'paged'        => $page,
-      'order_by'     => 'comment_ID',
+      'orderby'      => 'comment_ID',
       'order'        => 'ASC',
     )
   );
@@ -91,7 +91,7 @@ function wporg_export_user_data_by_email( $email_address, $page = 1 ) {
   }
 
   // Tell core if we have more comments to work on still.
-  $done = count( $comments ) > $number;
+  $done = count( $comments ) < $number;
   return array(
     'data' => $export_items,
     'done' => $done,
@@ -114,7 +114,7 @@ When registering you provide a friendly name for the export (to aid in debugging
 function wporg_register_user_data_exporters( $exporters ) {
   $exporters['my-plugin-slug'] = array(
     'exporter_friendly_name' => __( 'Comment Location Plugin', 'text-domain' ),
-    'callback'               => 'my_plugin_exporter',
+    'callback'               => 'wporg_export_user_data_by_email',
   );
   return $exporters;
 }

@@ -38,7 +38,7 @@ function wporg_remove_location_meta_from_comments_for_email( $email_address, $pa
       'author_email' => $email_address,
       'number'       => $number,
       'paged'        => $page,
-      'order_by'     => 'comment_ID',
+      'orderby'      => 'comment_ID',
       'order'        => 'ASC',
     )
   );
